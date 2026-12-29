@@ -1,19 +1,19 @@
 class Purple < Formula
   desc "Open-source terminal SSH manager and SSH config editor"
   homepage "https://github.com/erickochen/purple"
-  version "4.5.0"
+  version "4.5.1"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/erickochen/purple/releases/download/v4.5.0/purple-4.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "10e50bd14f9c35edc709f2f24e9e418278ea925a5123c4cd5c9c2b71998a9e51"
+      url "https://github.com/erickochen/purple/releases/download/v4.5.1/purple-4.5.1-aarch64-apple-darwin.tar.gz"
+      sha256 "5bc37fd8e23d1c05031c7da4aaff20803c7d81f8de695e14929529524eece429"
     end
     on_intel do
-      url "https://github.com/erickochen/purple/releases/download/v4.5.0/purple-4.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "6cd64b09385c9cd5777ee75fc0c3c85733152e385973eb2719322c662ecec729"
+      url "https://github.com/erickochen/purple/releases/download/v4.5.1/purple-4.5.1-x86_64-apple-darwin.tar.gz"
+      sha256 "7cb7fcdf0b7eafb9b28126fc9e0952216cba38f4be762970b7bfd78bc766710d"
     end
   end
 
